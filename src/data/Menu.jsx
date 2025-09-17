@@ -68,7 +68,7 @@ export const Menu = [
   },
   {
     id: 8,
-    tittel: "Pannekaker med syltetøy",
+    tittel: "Pannekaker",
     pris: "99 kr",
     ingredienser: "Pannekaker, jordbærsyltetøy, sukker",
     kategori: "Dessert",
@@ -84,7 +84,7 @@ export const Menu = [
   },
   {
     id: 10,
-    tittel: "Entrecôte med grønnsaker",
+    tittel: "Entrecôte",
     pris: "289 kr",
     ingredienser: "Entrecôte, asparges, poteter, peppersaus",
     kategori: "Hovedrett",

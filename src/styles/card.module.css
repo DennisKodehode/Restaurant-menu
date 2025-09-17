@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  width: 343px;
+  padding: 16px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+  box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.08);
+}
+
+.toprow {
+  display: flex;
+  width: 309px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h3 {
+  max-width: 220px;
+  color: #111;
+  font-family: Inter;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 0px;
+}
+
+.price {
+  color: #00b36b;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0px;
+}
+
+.pill {
+  display: flex;
+  padding: 4px 12px;
+  align-items: flex-start;
+  gap: 10px;
+  border-radius: 999px;
+  background: #d8d8d8;
+}
+
+.pillname {
+  color: #555;
+  font-family: Inter;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 0px;
+}
+
+.divider {
+  height: 1.5px;
+  width: 100%;
+  background: #d8d8d8;
+}
+
+.descriptionblock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  background: #fff;
+}
+
+.label {
+  color: #111;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 0px;
+}
+
+p {
+  color: #555;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0;
+}
